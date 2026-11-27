@@ -7,6 +7,36 @@
     <language>en</language>
 
     <item>
+      <title>Version 1.331.0</title>
+      <pubDate>Fri, 27 Nov 2026 19:56:50 +0200</pubDate>
+      <sparkle:version>2633100</sparkle:version>
+      <sparkle:shortVersionString>1.331.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <style>
+          body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; line-height: 1.4; }
+          h3 { margin: 0 0 10px 0; font-size: 15px; }
+          h4 { margin: 14px 0 4px 0; font-size: 13px; }
+          code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+          ul { margin: 0; padding-left: 20px; }
+          li { margin: 6px 0; }
+        </style>
+        <h3>What's New in 1.331.0</h3>
+        <h4>Changed</h4>
+        <ul>
+          <li><strong>Your licence is checked by Prodoozie itself</strong> — Prodoozie now confirms your licence key with its own service instead of Lemon Squeezy, the shop that sold keys until now and closes in March. A key you already have keeps working on the same Macs, with nothing to do. A new key comes by email when you buy on prodoozie.com.</li>
+          <li><strong>Blurs only what is private, and tighter</strong> — in a new Recording, Prodoozie still blurs email addresses, card numbers, bank accounts, keys and phone numbers when you stop. Names and links are found and listed in the Hidden tab instead of blurred, because most of them were menu items and web addresses you meant to show; one switch hides them. Each blur now hugs its text instead of covering the words beside it, and follows it while a window moves instead of blurring a big box for half a second.</li>
+          <li><strong>Share warns you before a long video may not fit</strong> — if a video could be bigger than the storage your links have left, the Share sheet says so before Create Link, instead of after minutes of preparing it. You can still share; it is only refused if it really does not fit.</li>
+        </ul>
+      ]]></description>
+      <enclosure
+        url="https://github.com/aristidesnakos/irecord-releases/releases/download/v1.331.0/Prodoozie.dmg"
+        type="application/x-apple-diskimage"
+        sparkle:edSignature="Fni82dSamecZzh1kNV+FriwS4/rBcbry2WjSQ3sND2uWueKUKuzQzI2tzShU0MWhnlnO1c4Z5laqE+cpSF4MDw==" length="9610473"
+      />
+    </item>
+
+    <item>
       <title>Version 1.324.1</title>
       <pubDate>Fri, 20 Nov 2026 12:40:19 +0200</pubDate>
       <sparkle:version>2632401</sparkle:version>
@@ -34,7 +64,6 @@
         sparkle:edSignature="RVtLGtx6+Qjq44drK9PsSBin0sopYYfYbbcENGTo8f04ib2A9hgde2soQNVcZTOBGEorGCrYQAbnTpYYYS/NDA==" length="9624886"
       />
     </item>
-
     <item>
       <title>Version 1.324.0</title>
       <pubDate>Fri, 20 Nov 2026 00:47:44 +0200</pubDate>
@@ -127,53 +156,6 @@
         url="https://github.com/aristidesnakos/irecord-releases/releases/download/v1.316.1/Prodoozie.dmg"
         type="application/x-apple-diskimage"
         sparkle:edSignature="VdtidHzQEy9BRBTtyQJtIJvoTQD7ULVJawp/4RH9hTCpU+8Nl70iXhj+aGTqvOX+1PUvxFozHBlmk81QPgMFBQ==" length="9103018"
-      />
-    </item>
-    <item>
-      <title>Version 1.316.0</title>
-      <pubDate>Thu, 12 Nov 2026 19:16:15 +0200</pubDate>
-      <sparkle:version>2631600</sparkle:version>
-      <sparkle:shortVersionString>1.316.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[
-        <style>
-          body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; line-height: 1.4; }
-          h3 { margin: 0 0 10px 0; font-size: 15px; }
-          h4 { margin: 14px 0 4px 0; font-size: 13px; }
-          code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
-          ul { margin: 0; padding-left: 20px; }
-          li { margin: 6px 0; }
-        </style>
-        <h3>What's New in 1.316.0</h3>
-        <h4>Added</h4>
-        <ul>
-          <li><strong>Auto-Edit cuts your restarts</strong> — press Auto-Edit and the false starts come out, each striped on the timeline until you keep or cut it. Undo puts back restarts, ums or pauses on their own or all at once.</li>
-          <li><strong>Templates for your brand</strong> — pick one of five looks in the Look tab to put an intro, chapter slides, a frame and an end card on your video in your colours at once.</li>
-          <li><strong>Crop each Section on its own</strong> — turn on "Crop each Section separately" under Crop in the Video tab, and the crop changes only the Section under the playhead.</li>
-        </ul>
-        <h4>Changed</h4>
-        <ul>
-          <li><strong>Make a Loop is calmer, and has undo</strong> — the picture comes first, and you add zooms, rings, arrows and words right on it. Drag a step's edge or click in the strip to move through it, and undo any change.</li>
-          <li><strong>Rename a Section where you type its title</strong> — the name you type in the Text tab now shows on the timeline, the clip and the picture.</li>
-          <li><strong>Section arrows only where there is something to open</strong> — the arrow beside a Section in the Text tab now appears only when it has caption lines to show.</li>
-          <li><strong>A simpler Save Video</strong> — it opens on just the file's name, its folder and its size; quality, shapes and subtitles are under Options.</li>
-        </ul>
-        <h4>Fixed</h4>
-        <ul>
-          <li><strong>Ums are cut even with captions off</strong> — every new take now loses its ums, with or without captions.</li>
-          <li><strong>Going Home no longer stops the tidy-up</strong> — a new take is tidied and checked for private text even if you leave the editor straight away.</li>
-          <li><strong>Rings in Make a Loop stay where you put them</strong> — a ring no longer splits its step, and rings and the zoom box follow the pointer as you drag.</li>
-          <li><strong>Titles you typed before show on the timeline</strong> — a Section titled in an earlier version now shows that title on the timeline and its clip.</li>
-          <li><strong>Full-screen windows can be recorded</strong> — a window that is full screen in its own Space is now offered in the New Recording window.</li>
-          <li><strong>A hidden window says so</strong> — a window Stage Manager keeps out of sight now says it is hidden and how to bring it up, instead of waiting forever.</li>
-          <li><strong>Loops keep what a newer version added</strong> — an older copy of Prodoozie no longer drops parts of a loop a newer one added.</li>
-          <li><strong>The right window is picked for you</strong> — when your last window is closed, the New Recording window now picks that app's biggest window, never a tiny one.</li>
-        </ul>
-      ]]></description>
-      <enclosure
-        url="https://github.com/aristidesnakos/irecord-releases/releases/download/v1.316.0/Prodoozie.dmg"
-        type="application/x-apple-diskimage"
-        sparkle:edSignature="r++K3eMRWJOLwUWp9Lh8WaG6dZp1bb7vya/ZjvZNSNp1UJ9y5x6sgvC8zw7Tap1yXjkByNPfG42aVDMFcfa9Dg==" length="9120144"
       />
     </item>
     <item>
