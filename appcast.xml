@@ -7,6 +7,36 @@
     <language>en</language>
 
     <item>
+      <title>Version 1.334.0</title>
+      <pubDate>Mon, 30 Nov 2026 10:51:46 +0200</pubDate>
+      <sparkle:version>2633400</sparkle:version>
+      <sparkle:shortVersionString>1.334.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <style>
+          body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; line-height: 1.4; }
+          h3 { margin: 0 0 10px 0; font-size: 15px; }
+          h4 { margin: 14px 0 4px 0; font-size: 13px; }
+          code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+          ul { margin: 0; padding-left: 20px; }
+          li { margin: 6px 0; }
+        </style>
+        <h3>What's New in 1.334.0</h3>
+        <h4>Added</h4>
+        <ul>
+          <li><strong>Background noise is turned down for you</strong> — an air conditioner, a fan or a computer's hum under your voice is now turned down in the editor and in the saved video, with nothing to do. Prodoozie learns the noise from the pauses in each take, and your voice keeps its level and stays in sync with your face. It is on for new Recordings; for one you already made, turn on Reduce Background Noise in the editor's Video tab.</li>
+          <li><strong>Crop is easier to find</strong> — Crop now has its own place at the top of the editor's Video tab, apart from the buttons that change a clip, so it no longer hides among them.</li>
+          <li><strong>Crop starts where the action is</strong> — when you crop a take that has no crop yet, the box now starts around the part of the screen where things happened, such as a phone-sized page on an empty desktop, instead of the whole picture. Move it, or press Whole frame to start over, then Done. A 9:16 button makes the box phone-shaped around the same middle. With an OpenRouter key connected, Suggest with AI asks a model for the box; it sends one picture of the take with everything hidden on it blacked out.</li>
+        </ul>
+      ]]></description>
+      <enclosure
+        url="https://github.com/aristidesnakos/irecord-releases/releases/download/v1.334.0/Prodoozie.dmg"
+        type="application/x-apple-diskimage"
+        sparkle:edSignature="jmmor6mxXYOJ7YpeXJ3z6KKGAiwFjEFyQJLJxmf/mT0AzYNpAg2AJP3sVFZocmkwuknVsOJvHEnjCS6lXpgYDw==" length="9785877"
+      />
+    </item>
+
+    <item>
       <title>Version 1.331.0</title>
       <pubDate>Fri, 27 Nov 2026 19:56:50 +0200</pubDate>
       <sparkle:version>2633100</sparkle:version>
@@ -35,7 +65,6 @@
         sparkle:edSignature="Fni82dSamecZzh1kNV+FriwS4/rBcbry2WjSQ3sND2uWueKUKuzQzI2tzShU0MWhnlnO1c4Z5laqE+cpSF4MDw==" length="9610473"
       />
     </item>
-
     <item>
       <title>Version 1.324.1</title>
       <pubDate>Fri, 20 Nov 2026 12:40:19 +0200</pubDate>
@@ -129,33 +158,6 @@
         url="https://github.com/aristidesnakos/irecord-releases/releases/download/v1.319.0/Prodoozie.dmg"
         type="application/x-apple-diskimage"
         sparkle:edSignature="3aH1szPcxUg07lTlj/ZifKqYE2tYufLwYau21CMI52f/rHX7hd0bV5dYOvI//Kc7EA0OkexXLeNm08APgt4pDQ==" length="9122663"
-      />
-    </item>
-    <item>
-      <title>Version 1.316.1</title>
-      <pubDate>Thu, 12 Nov 2026 20:59:13 +0200</pubDate>
-      <sparkle:version>2631601</sparkle:version>
-      <sparkle:shortVersionString>1.316.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[
-        <style>
-          body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; line-height: 1.4; }
-          h3 { margin: 0 0 10px 0; font-size: 15px; }
-          h4 { margin: 14px 0 4px 0; font-size: 13px; }
-          code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
-          ul { margin: 0; padding-left: 20px; }
-          li { margin: 6px 0; }
-        </style>
-        <h3>What's New in 1.316.1</h3>
-        <h4>Changed</h4>
-        <ul>
-          <li><strong>Make a Loop shows what you made</strong> — a step you pick now opens once its rings and words are showing. Zoom waits for you to drag before it zooms, and a step's edges are easier to see and grab.</li>
-        </ul>
-      ]]></description>
-      <enclosure
-        url="https://github.com/aristidesnakos/irecord-releases/releases/download/v1.316.1/Prodoozie.dmg"
-        type="application/x-apple-diskimage"
-        sparkle:edSignature="VdtidHzQEy9BRBTtyQJtIJvoTQD7ULVJawp/4RH9hTCpU+8Nl70iXhj+aGTqvOX+1PUvxFozHBlmk81QPgMFBQ==" length="9103018"
       />
     </item>
     <item>
